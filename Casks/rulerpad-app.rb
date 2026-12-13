@@ -1,8 +1,8 @@
 cask "rulerpad-app" do
-  version "0.1.2"
-  sha256 "d34d09a80c7cd2686cbabe40bdac4d413b7014a8fe02a237c275d969e829f6bf"
+  version "0.1.3"
+  sha256 "a813267b18dfe9c61ced7425aa596a16e828be2579898d21e933258502d9b607"
 
-  url "https://dl.rulerpad.com/v1/archives/desktop/v#{version}/Rulerpad-#{version}.dmg"
+  url "https://dl.rulerpad.com/v1/archives/desktop/v#{version}/Rulerpad.dmg"
   name "Rulerpad"
   desc "Desktop workspace for coding agents"
   homepage "https://rulerpad.com/"
