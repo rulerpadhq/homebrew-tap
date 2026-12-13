@@ -1,27 +1,27 @@
 class Rulerpad < Formula
   desc "Managed run and continuity layer for coding agents"
   homepage "https://rulerpad.com"
-  version "0.1.2"
+  version "0.1.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://dl.rulerpad.com/v1/archives/v0.1.2/rulerpad-v0.1.2-macos-aarch64.tar.gz"
-      sha256 "963b5861eceb8edb506c00cb0ca02a544196934d0bf5b31d5d56003cf39f5d0d"
+      url "https://dl.rulerpad.com/v1/archives/v0.1.3/rulerpad-v0.1.3-macos-aarch64.tar.gz"
+      sha256 "3d6617722cbc0713463f33d49a2fe19586a0212f5006796779f717d48f959c03"
     end
     on_intel do
-      url "https://dl.rulerpad.com/v1/archives/v0.1.2/rulerpad-v0.1.2-macos-x86_64.tar.gz"
-      sha256 "f50f0a49a8d109f5445a4143f06095e2fa3a30f530033763c5f36ce2d4ffc05c"
+      url "https://dl.rulerpad.com/v1/archives/v0.1.3/rulerpad-v0.1.3-macos-x86_64.tar.gz"
+      sha256 "6c85de3e8cb45e64733268dca0301397bf78dbc7c17d725bb27cddcd757c5884"
     end
   end
   on_linux do
     on_arm do
-      url "https://dl.rulerpad.com/v1/archives/v0.1.2/rulerpad-v0.1.2-linux-aarch64.tar.gz"
-      sha256 "70d15be82d8e7a5df1a7cfcbf52d587f2c37fcec07673d87eee0e8e715c33ae1"
+      url "https://dl.rulerpad.com/v1/archives/v0.1.3/rulerpad-v0.1.3-linux-aarch64.tar.gz"
+      sha256 "7753de68616791f7931b0855121e03d07e68f1387aafb54713bb5c50852b2d54"
     end
     on_intel do
-      url "https://dl.rulerpad.com/v1/archives/v0.1.2/rulerpad-v0.1.2-linux-x86_64.tar.gz"
-      sha256 "02d7b8fddb620ece03081f39862dda710b8b338ed71eccb4c32e6308169e6e48"
+      url "https://dl.rulerpad.com/v1/archives/v0.1.3/rulerpad-v0.1.3-linux-x86_64.tar.gz"
+      sha256 "b4edc5fd20f2fd28ff39017491b44be98ff25df5b9b82fa41144fa3d0493c07b"
     end
   end
 
