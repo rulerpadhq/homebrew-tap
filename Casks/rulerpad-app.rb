@@ -1,6 +1,6 @@
 cask "rulerpad-app" do
-  version "0.1.3"
-  sha256 "a813267b18dfe9c61ced7425aa596a16e828be2579898d21e933258502d9b607"
+  version "0.2.0"
+  sha256 "591fcc40d14c8f66ac3184106db2fab7a21d1f39408a2c08f5a7d048b0a5b22b"
 
   url "https://dl.rulerpad.com/v1/archives/desktop/v#{version}/Rulerpad.dmg"
   name "Rulerpad"
